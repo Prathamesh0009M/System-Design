@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\CC_Tech\\System_design\\factorydesign\\factorydesign.csproj": {}
+    "D:\\cctech\\System_design\\factorydesign\\factorydesign.csproj": {}
   },
   "projects": {
-    "D:\\CC_Tech\\System_design\\factorydesign\\factorydesign.csproj": {
+    "D:\\cctech\\System_design\\factorydesign\\factorydesign.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\CC_Tech\\System_design\\factorydesign\\factorydesign.csproj",
+        "projectUniqueName": "D:\\cctech\\System_design\\factorydesign\\factorydesign.csproj",
         "projectName": "factorydesign",
-        "projectPath": "D:\\CC_Tech\\System_design\\factorydesign\\factorydesign.csproj",
+        "projectPath": "D:\\cctech\\System_design\\factorydesign\\factorydesign.csproj",
         "packagesPath": "C:\\Users\\prathamesh\\.nuget\\packages\\",
-        "outputPath": "D:\\CC_Tech\\System_design\\factorydesign\\obj\\",
+        "outputPath": "D:\\cctech\\System_design\\factorydesign\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\prathamesh\\AppData\\Roaming\\NuGet\\NuGet.Config",
